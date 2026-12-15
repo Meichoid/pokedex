@@ -5,7 +5,7 @@
  * @param mixed $data ce qu'on envoie (tableau, nombre, texte…)
  * @param int $status le code HTTP : 200 OK, 400 requête invalide, 404 introuvable…
  */
-function sendJson(mixed $data, int $status = 200): never
+function sendJson($data, int $status = 200)
 {
     http_response_code($status);
     header('Content-Type: application/json; charset=utf-8');
