@@ -45,7 +45,7 @@ function isInTeam(id) {
  * @param {number} id
  */
 function removeFromTeam(id) {
-    team = team.filter((memberId) => memberId !== id);
+  team = team.filter((memberId) => memberId !== id);
 }
 
 /**
@@ -103,7 +103,7 @@ function showDetailMessage(text) {
  *
  * @param {Pokemon} pokemon
  */
-  function updateTeamButton(pokemon) {
+function updateTeamButton(pokemon) {
   const button = document.querySelector('#team-toggle');
   button.classList.remove('button-outline');
   button.disabled = false;
@@ -177,7 +177,7 @@ function renderTeam() {
  *   - le bloc de fin (le formulaire et le premier renderTeam) est fourni : laisse-le.
  */
 function setupTeam() {
-    document.querySelector('#team-toggle').addEventListener('click', () => {
+  document.querySelector('#team-toggle').addEventListener('click', () => {
     if (isInTeam(currentPokemon.id)) {
       removeFromTeam(currentPokemon.id);
       renderTeam();
