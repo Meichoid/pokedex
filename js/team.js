@@ -103,8 +103,6 @@ function showDetailMessage(text) {
  *
  * @param {Pokemon} pokemon
  */
-function updateTeamButton(pokemon) {
-  // TODO ★★ À toi de jouer. Pourquoi, découpage et indices : page de l'étape 3, section « updateTeamButton ».
   function updateTeamButton(pokemon) {
   const button = document.querySelector('#team-toggle');
   button.classList.remove('button-outline');
@@ -122,7 +120,7 @@ function updateTeamButton(pokemon) {
     button.textContent = "Ajouter à l'équipe";
   }
 }
-}
+
 
 /**
  * ★★ renderTeam : redessine tout ce qui dépend de l'équipe. Appelle-la après chaque changement de team.
@@ -140,7 +138,6 @@ function updateTeamButton(pokemon) {
  * Règles :
  *   - c'est la seule fonction qui affiche l'équipe : après elle, tout l'écran dit la même chose que team.
  */
-function renderTeam() {
 function renderTeam() {
   document.querySelector('#team-count').textContent = team.length;
   document.querySelector('#team-count-badge').textContent = team.length;
@@ -163,7 +160,7 @@ function renderTeam() {
 
   renderSummary(members);
 }
-}
+
 
 /**
  * ★★ setupTeam : branche les événements de l'équipe. main.js l'appelle une fois, au démarrage.
